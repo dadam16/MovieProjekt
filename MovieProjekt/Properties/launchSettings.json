@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "MovieProjekt": {
+      "commandName": "Project"
+    },
+    "MovieProjektConsole": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
